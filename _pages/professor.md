@@ -172,6 +172,7 @@ permalink: /professor/
   <ul class="custom-list">
     <li><span class="year-span">2026</span> 2026 World's Top 2% Scientists 등재</li>
     <li><span class="year-span">2026</span> 부산대학교 공과대학 우수연구자상</li>
+    <li><span class="year-span">2026</span> Journal of Magnesium and Alloys 우수리뷰어상</li>
     <li><span class="year-span">2025</span> 2025 World's Top 2% Scientists 등재</li>
     <li><span class="year-span">2025</span> 한국소성·가공학회 제14회 신진학술상</li>
     <li><span class="year-span">2025</span> KIM 논문상 (제1부문 및 제2부문)</li>
