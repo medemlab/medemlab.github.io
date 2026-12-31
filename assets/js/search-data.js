@@ -521,16 +521,16 @@ ninja.data = [{
           description: "",
           section: "Profiles",handler: () => {
               window.location.href = "/profiles/003_In-Su_Kim/";
-            },},{id: "profiles-유진영",
-          title: '유진영',
-          description: "",
-          section: "Profiles",handler: () => {
-              window.location.href = "/profiles/004_Jinyeong_Yu/";
             },},{id: "profiles-이명재",
           title: '이명재',
           description: "",
           section: "Profiles",handler: () => {
-              window.location.href = "/profiles/005_Myoungjae_Lee/";
+              window.location.href = "/profiles/004_Myoungjae_Lee/";
+            },},{id: "profiles-유진영",
+          title: '유진영',
+          description: "",
+          section: "Profiles",handler: () => {
+              window.location.href = "/profiles/005_Jinyeong_Yu/";
             },},{id: "profiles-배민화",
           title: '배민화',
           description: "",
@@ -556,8 +556,8 @@ ninja.data = [{
           description: "",
           section: "Profiles",handler: () => {
               window.location.href = "/profiles/010_Tae-Jin_Kang/";
-            },},{id: "profiles-",
-          title: '',
+            },},{id: "profiles-이현진",
+          title: '이현진',
           description: "",
           section: "Profiles",handler: () => {
               window.location.href = "/profiles/011_HyeonJin_Lee/";
