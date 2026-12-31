@@ -1,7 +1,7 @@
 ---
 layout: about
 title: 김민섭
-first_name: Mingseob
+first_name: Minseob
 last_name: Kim
 category: Alumni    # Professor / Member / Almuni
 course: MS        # (Members) Post-Doc / PhD / MS / Undergrad
