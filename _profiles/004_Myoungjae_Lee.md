@@ -6,7 +6,7 @@ last_name: Lee
 category: Alumni    # Professor / Member / Almuni
 course: MS        # (Members) Post-Doc / PhD / MS / Undergrad
                     # (Alumni) PhD / MS
-importance: 5
+importance: 4
 graduation_year: 2022
 graduation_season: Spring # Spring / Fall
 degree: M.S.

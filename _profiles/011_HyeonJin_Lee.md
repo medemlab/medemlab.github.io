@@ -11,6 +11,6 @@ graduation_year: 2023
 graduation_season: Spring # Spring / Fall
 degree: M.S.
 current_affl: "효성중공업"
-affl_url: "https://www.hyosungheavyindustries.com/kr
+affl_url: "https://www.hyosungheavyindustries.com/kr"
 excluded_from: 2025 # ~년부터 출판된 논문에는 밑줄 제외
 ---

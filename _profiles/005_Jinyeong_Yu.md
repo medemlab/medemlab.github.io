@@ -6,7 +6,7 @@ last_name: Yu
 category: Alumni    # Professor / Member / Almuni
 course: PhD        # (Members) Post-Doc / PhD / MS / Undergrad
                     # (Alumni) PhD / MS
-importance: 4
+importance: 5
 graduation_year: 2025
 graduation_season: Fall # Spring / Fall
 degree: Ph.D.
